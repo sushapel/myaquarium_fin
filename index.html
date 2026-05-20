@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>2D Aquarium</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<div id="aquarium">
+
+  <div id="sliders">
+    <input type="range" id="hue1" min="0" max="360" value="200">
+    <input type="range" id="hue2" min="0" max="360" value="180">
+  </div>
+
+  <div id="points" class="ui">נקודות: <span id="pointsNum">0</span></div>
+
+  <div id="catalog" class="ui circle">
+    <img src="bookfish.png" class="ui-img">
+  </div>
+
+  <div id="catalogWindow" class="catalog-window">
+    
+    <div class="catalog-row">
+      <img src="fish1.png" class="catalog-fish">
+      <span class="catalog-price">4</span>
+      <button class="catalog-buy-btn" data-fish="fish1" data-price="4">+</button>
+    </div>
+
+    <div class="catalog-row">
+      <img src="fish4.png" class="catalog-fish">
+      <span class="catalog-price">5</span>
+      <button class="catalog-buy-btn" data-fish="fish4" data-price="5">+</button>
+    </div>
+
+    <div class="catalog-row">
+      <img src="fish3.png" class="catalog-fish">
+      <span class="catalog-price">8</span>
+      <button class="catalog-buy-btn" data-fish="fish3" data-price="8">+</button>
+    </div>
+
+    <div class="catalog-row">
+      <img src="fish2.png" class="catalog-fish">
+      <span class="catalog-price">10</span>
+      <button class="catalog-buy-btn" data-fish="fish2" data-price="10">+</button>
+    </div>
+
+  </div>
+
+  <div id="decor" class="ui circle">
+    <img src="housebook.png" class="ui-img">
+  </div>
+
+  <div id="decorWindow" class="catalog-window">
+    <div class="catalog-row">
+      <img src="seaweed.png" class="catalog-fish">
+      <span class="catalog-price">5</span>
+      <button class="decor-buy-btn" data-decor="seaweed" data-price="5">+</button>
+    </div>
+  </div>
+
+  <div id="food" class="ui circle">
+    <div id="foodIcon" class="food-icon">
+      <img src="foodbag.png" class="ui-img">
+    </div>
+  </div>
+
+  <div id="floatingFoodIcon" class="food-icon floating-food">
+    <img src="foodbag.png" class="ui-img">
+  </div>
+
+  <input type="file" id="fileInput" accept="image/png, image/jpeg" hidden>
+
+  <div id="fish1" class="fish-wrapper">
+    <div id="fishName" class="fish-label">דג ללא שם - דרגה 1</div>
+    <img src="fish1.png" class="fish">
+  </div>
+
+  <div id="popup">
+    <div class="popup-content">
+      <input id="nameInput" type="text">
+      <div>
+        <button id="saveBtn">שמור</button>
+        <button id="exitBtn">בטל</button>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
